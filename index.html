@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>高明明 - Java开发工程师</title>
+  <title>高明明 - 全栈开发工程师</title>
   <style>
     /* ========== Reset & Base ========== */
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -54,6 +54,8 @@
     }
     .header .contact-grid span { white-space: nowrap; }
     .contact-label { opacity: .7; margin-right: 4px; }
+    .header .contact-grid a { color: #dbeafe; text-decoration: underline; text-underline-offset: 2px; }
+    .header .contact-grid .full { grid-column: 1 / -1; }
 
     /* ========== Nav ========== */
     .nav {
@@ -278,13 +280,15 @@
     <div class="header-top">
       <div>
         <h1>高明明</h1>
-        <div class="subtitle">Java 开发工程师 · 6年经验</div>
+        <div class="subtitle">7年经验 · Java后端为主 / Vue全栈 · 架构设计 · 信创/高并发/工作流实战</div>
       </div>
       <div class="contact-grid">
         <span><span class="contact-label">电话：</span>15655850317</span>
         <span><span class="contact-label">邮箱：</span>aiming317@126.com</span>
-        <span><span class="contact-label">出生：</span>1996-03</span>
+        <span><span class="contact-label">出生：</span>1996-03 · 男</span>
         <span><span class="contact-label">现居：</span>合肥市蜀山区</span>
+        <span><span class="contact-label">籍贯：</span>安徽省阜阳市</span>
+        <span><span class="contact-label">在线简历：</span><a href="https://aiming317.github.io/resumeShow/" target="_blank">aiming317.github.io/resumeShow</a></span>
       </div>
     </div>
   </header>
@@ -304,23 +308,22 @@
     <!-- 求职意向 -->
     <div class="section">
       <div class="section-title"><span class="icon">✦</span>求职意向</div>
-      <p>Java 开发相关工作（接受全栈）&nbsp;&nbsp;|&nbsp;&nbsp;期望薪资：14K</p>
+      <p>全栈开发工程师&nbsp;&nbsp;|&nbsp;&nbsp;期望薪资：面议</p>
     </div>
 
     <!-- 专业技能 -->
     <div class="section" id="skills">
       <div class="section-title"><span class="icon">◆</span>专业技能</div>
       <ul class="skills-list">
-        <li>具备扎实的 Java 基础，具有良好的编码习惯</li>
-        <li>有 ERP、环保、物联网领域后端（Java）、前端（Vue）、APP（非原生）开发经验</li>
-        <li>熟练使用 MySQL、SqlServer、达梦、人大金仓等关系型数据库，熟悉 Redis、MongoDB 非关系型数据库</li>
-        <li>熟练掌握 SQL 语言，具备 MySQL、SqlServer 索引优化、查询优化的能力</li>
-        <li>熟练使用 SpringBoot、Mybatis、Flowable、Redis、MongoDB、Vue 等主流框架</li>
+        <li>熟练使用 ChatGPT、Qoder、DeepSeek 等 AI 工具辅助需求分析、代码生成、协议解析调试与部署脚本编写，具备把 AI 真正嵌入研发流程的实践经验，提升开发效率与代码质量；能掌握 MCP Server 和 Agent Skills 的开发和发布</li>
+        <li>具备扎实的 Java 基础，熟练 SpringBoot、MyBatis/MyBatisPlus、Flowable、Sa-Token、Netty、RabbitMQ，具有良好的编码习惯</li>
+        <li>具备扎实的前端基础（JavaScript/TypeScript/CSS/HTML），熟悉常见构建、发布机制，熟练掌握 Vite 的使用与 Vue3 开发框架</li>
+        <li>有 ERP、环保、物联网、自营商城等多领域后端/全栈开发经验，熟悉从需求分析到上线的完整流程</li>
+        <li>熟练使用 MySQL、SqlServer、达梦、人大金仓等关系型数据库，熟悉 Redis、MongoDB 非关系型数据库；具备索引优化、查询优化能力</li>
         <li>熟练运用 IDEA、WebStorm 开发工具，Maven 项目管理工具，Git、SVN 版本控制工具</li>
         <li>熟练使用 Kettle 工具进行数据清洗、数据迁移</li>
-        <li>了解 Linux 运维知识，有 Linux 下环境搭建部署经验，能独立在 Linux 环境下部署系统应用及运维</li>
-        <li>有负责系统设计、研发和带队经验</li>
-        <li>积极拥抱 AI 技术，熟练运用 ChatGPT、Qoder 等 AI 编程助手，具备 Prompt 工程实践经验，将 AI 深度融入研发全流程，显著提升开发效率</li>
+        <li>了解 Linux 运维知识，有 Linux 下环境搭建部署经验，能够独立在 Linux 环境下部署系统应用及运维</li>
+        <li>有系统设计、研发与带队经验，能独立负责模块设计与任务拆解分配</li>
       </ul>
     </div>
 
@@ -348,20 +351,21 @@
           <span class="exp-date">2025.12 - 2026.10</span>
         </div>
         <ul class="exp-list">
-          <li>TPA 瀚银通、支付开发维护</li>
-          <li>BI 数据管理</li>
+          <li>TPA 瀚银通：对接保险公司系统案件来源，打通理赔案件数据链路</li>
+          <li>直付开发维护：保障药店直付与控药核心功能稳定运行</li>
+          <li>BI 数据管理：支撑业务数据统计与决策</li>
         </ul>
       </div>
 
       <div class="exp-item">
         <div class="exp-header">
           <span class="exp-company">安徽环境智能科技有限公司</span>
-          <span class="exp-date">2021.10 - 2025.12</span>
+          <span class="exp-date">2021.10 - 2025.10</span>
         </div>
         <ul class="exp-list">
-          <li>数据联网上报系统设计开发</li>
+          <li>数据联网上报系统设计开发（核心项目，见下）</li>
           <li>证据链系统文件管理模块设计、开发</li>
-          <li>固废电子秤平台设计、开发</li>
+          <li>固废电子秤平台设计、开发（主导设计开发）</li>
           <li>集团公司 ERP 系统相关模块设计、开发</li>
         </ul>
       </div>
@@ -408,19 +412,19 @@
           <span class="tech-tag">Vue3</span>
           <span class="tech-tag">Ant Design</span>
         </div>
-        <div class="project-desc">大集团综合 ERP 集成化软件系统，涵盖统一门户、人力资源、财务管理、监督系统、电子招采等模块，帮助大型企业集团管理内部资源、业务流程和数据，优化资源配置。</div>
+        <div class="project-desc">大集团综合 ERP 集成化软件系统，旨在帮助大型企业集团管理内部资源、业务流程和数据。将各部门、业务流程和系统集成在一起，使管理人员更高效地进行决策，优化资源配置，提高整体运营效率。包含统一门户、人力资源、财务管理、监督系统、电子招采等模块。负责党建模块与招聘模块从 0 到 1 的全流程。</div>
         <div class="project-sub">任务与责任</div>
         <ul>
-          <li>搭建部署环境：Linux 安装 kingBase、minio，部署系统、运维开发库表</li>
-          <li>党建模块：党组织管理、党员活动和党务工作数字化管理；对接工商银行接口实现党费收缴；基于 Flowable 实现党费支出审批</li>
-          <li>人力资源招聘模块：从招聘需求到录用的全流程系统化办理；对接微信公众号和短信推送；基于 Flowable 实现招聘审批流程</li>
+          <li><strong>搭建部署环境（满足信创）：</strong>负责 Linux 安装 KingBase、MinIO、SFTP 等环境，部署系统、运维开发库表，解决 MybatisPlus 与 KingBase 的兼容问题</li>
+          <li><strong>党建模块（调研—设计—开发—对接全负责）：</strong>负责需求调研、库表设计，完成党员信息、党组织信息、党务管理、党风廉政、三会一课等功能；对接工商银行 API 实现党费线上收缴，采用 FTP 上报文本方式，处理银行回调验签与对账一致性；基于 Flowable 实现党费支出审批，把审批链路调整为动态化、流程化</li>
+          <li><strong>招聘模块（调研—设计—开发—对接全负责）：</strong>覆盖招聘需求计划→发布→报名→资格审查→审批→笔试→面谈→面试→组织考察→研究决定→录用审批→储备人才库的完整链路；整体负责调研与库表设计，对接微信公众号、创瑞短信平台实现面试、笔试通知推送</li>
         </ul>
         <div class="project-sub">项目亮点</div>
         <ul class="highlight-list">
-          <li><strong>国产数据库适配：</strong>采用人大金仓（kingBase），满足信创合规要求</li>
-          <li><strong>工作流引擎深度应用：</strong>基于 Flowable 实现多条业务审批链路，灵活配置流程节点</li>
-          <li><strong>多渠道第三方对接：</strong>工商银行 API、微信公众号、短信网关等多类型外部系统集成</li>
-          <li><strong>全栈模块化开发：</strong>独立完成从需求调研、库表设计到前后端开发的全流程</li>
+          <li><strong>国产数据库适配：</strong>采用人大金仓（KingBase）国产数据库，满足信创合规要求，具备国产化环境下的开发与部署经验</li>
+          <li><strong>工作流引擎深度应用：</strong>基于 Flowable 实现党费支出审批、招聘流程审批等多条业务审批链路，灵活配置流程节点，实现复杂业务流程的自动化流转</li>
+          <li><strong>多渠道第三方对接：</strong>对接工商银行 API 实现党费线上收缴，对接微信公众号实现面试/笔试通知推送，对接短信网关实现录用信息触达，具备多类型外部系统集成的实战经验</li>
+          <li><strong>全栈模块化开发：</strong>独立完成党建模块与招聘模块从需求调研、库表设计到功能开发的全流程，涵盖前后端（Vue3 + SpringBoot），体现较强的系统设计能力与任务拆解分配能力</li>
         </ul>
       </div>
 
@@ -439,58 +443,33 @@
           <span class="tech-tag">Vue3</span>
           <span class="tech-tag">Element-Plus</span>
         </div>
-        <div class="project-desc">面向地表水、环境空气、噪声自动监测站，采集全省各级监测站数据，实现监测数据采集、联网、审核、统计分析等功能，实现省级统一联网监管。</div>
-        <div class="project-sub">任务与责任</div>
+        <div class="project-desc">省级试点项目，接入 2 个地市、237 台数采仪，接收多地市监测站装配的数采仪上报的空气质量原始报文，完成协议解析、分库分表存储与统计展示，对接省厅 ODS 库。</div>
+        <div class="project-sub">任务与责任（全栈开发，统筹开发）</div>
         <ul>
-          <li>基于 Docker 搭建模拟省厅部署环境，搭建 MySQL 主从模式</li>
-          <li>搭建 air-server：整合 Netty 接收原始报文，RabbitMQ 消息分发，Sharding-JDBC 按季度分表</li>
-          <li>搭建 air-client：整合 RabbitMQ 开发 HJ212 协议解析，按月份分表入库</li>
-          <li>搭建 air-view 前后端分离项目，展示统计空气质量数据</li>
+          <li><strong>AI 辅助开发落地：</strong>使用 DeepSeek 等 AI 工具辅助需求分析、代码生成、HJ212 协议解析调试及部署脚本编写，提升编码效率与问题排查速度</li>
+          <li><strong>环境搭建与主从架构（独立搭建）：</strong>搭建模拟省厅部署环境（Linux、JDK1.8、MySQL、MQ、Redis、Nginx、Node），实现空气质量数据同时落自用库与省厅 ODS 库，并搭建 MySQL 主从模式</li>
+          <li><strong>air-server 高并发采集端（核心设计）：</strong>整合 Netty 构建 TCP 长连接服务，开发多层 Handler，处理粘包、半包、脏数据，依次完成 CRC 校验、设备验证、落表 MQ；实时接收地市上报原始报文，整合 RabbitMQ 将原始报文异步发送到 MQ，实现采集与解析解耦、削峰填谷</li>
+          <li><strong>air-client 协议解析端·难点一（HJ212 协议解析）：</strong>深挖 HJ212 协议文档，纯协议解析，基于文档中的数据格式逐层解析因子数据；一条完整数据对象整理为三个 Map：公共段（QN/ST/CN/PW/MN/Flag/PNUM/PNO/RF）、params（CP 区普通键值）、factors（因子编码→统计标识→值）</li>
+          <li><strong>air-client 协议解析端·难点二（分表存储）：</strong>使用 Sharding-JDBC 按季度分表存储，应对数据持续增长，从 0 到 1 使用新技术</li>
+          <li><strong>air-view 前后端分离展示：</strong>搭建 Vue3 + Element-Plus 前端，展示空气质量统计与评优；针对“一张图”统计接口多数据源聚合慢的问题，优化数据库索引并采用 CompletableFuture 将多维度查询拆分为并行任务，用线程池编排执行，显著降低接口响应时间</li>
         </ul>
         <div class="project-sub">项目亮点</div>
         <ul class="highlight-list">
-          <li><strong>高并发数据采集：</strong>Netty 构建高性能 TCP 长连接服务，支撑大规模设备并发接入</li>
-          <li><strong>消息队列削峰解耦：</strong>RabbitMQ 实现采集与解析异步解耦，保障高峰期稳定性</li>
-          <li><strong>分库分表海量存储：</strong>Sharding-JDBC 按季度/月份分表，有效应对数据持续增长</li>
-          <li><strong>Docker 容器化部署：</strong>MySQL 主从复制架构，实现数据读写分离与高可用</li>
-          <li><strong>CompletableFuture 并发优化：</strong>多维度数据查询并行执行，显著降低接口响应时间</li>
-          <li><strong>HJ212 协议解析：</strong>深度对接环保行业标准协议，实现多类型监测数据标准化解析</li>
+          <li><strong>高并发数据采集架构：</strong>采用 Netty 构建高性能 TCP 长连接服务，实时接收多地市监测站上报的原始报文，支撑大规模设备并发接入</li>
+          <li><strong>消息队列削峰解耦：</strong>引入 RabbitMQ 实现报文采集与解析的异步解耦，通过消息队列削峰填谷，保障系统在数据高峰时段的稳定性</li>
+          <li><strong>分库分表海量数据存储：</strong>使用 Sharding-JDBC 实现数据分片策略，按季度分表（air-server 端）与按月份分表（air-client 端），有效应对环境监测数据的持续增长，保障查询性能</li>
+          <li><strong>HJ212 协议解析：</strong>深度对接环保行业 HJ212 标准协议，实现多类型监测数据的标准化解析与入库</li>
+          <li><strong>CompletableFuture 并发查询优化：</strong>针对“一张图”统计接口多数据源聚合查询慢的问题，采用 CompletableFuture 将多维度数据查询拆分为并行任务，利用线程池编排执行，显著降低接口响应时间，提升页面加载体验</li>
         </ul>
       </div>
 
-      <!-- 项目三 -->
-      <div class="project-card">
-        <div class="project-name">移动执法子系统 —— 证据链系统</div>
-        <div class="project-tech">
-          <span class="tech-tag">SpringBoot</span>
-          <span class="tech-tag">Shiro</span>
-          <span class="tech-tag">MybatisPlus</span>
-          <span class="tech-tag">minio</span>
-          <span class="tech-tag">MySQL</span>
-          <span class="tech-tag">Vue3</span>
-          <span class="tech-tag">Element-Plus</span>
-        </div>
-        <div class="project-desc">移动执法系统结合移动互联技术，支持手机端、Pad 端、Web 端多平台操作，将执法工作与智能终端无缝结合，构建智能执法监督体系。支持现场笔录、取证上传、证据链保存与案件索引生成。</div>
-        <div class="project-sub">任务与责任</div>
-        <ul>
-          <li>实现文件上传、断点续传、大文件分片上传、留痕等后端接口设计及开发</li>
-          <li>实现文件分享、下载，设置过期时间、提取码、分享人、数据权限控制、下载留痕等功能</li>
-        </ul>
-        <div class="project-sub">项目亮点</div>
-        <ul class="highlight-list">
-          <li><strong>大文件上传方案：</strong>断点续传与分片上传，解决弱网环境下大体积证据文件传输问题</li>
-          <li><strong>文件安全分享机制：</strong>过期时间、提取码、指定分享人、数据权限控制，保障证据安全</li>
-          <li><strong>操作留痕与审计追踪：</strong>全链路留痕，满足执法证据链完整性与可追溯性要求</li>
-          <li><strong>MinIO 对象存储集成：</strong>私有化对象存储服务，适配政务场景数据安全要求</li>
-        </ul>
-      </div>
     </div>
 
     <!-- 自我评价 -->
     <div class="section" id="evaluation">
       <div class="section-title"><span class="icon">◆</span>自我评价</div>
       <div class="eval-text">
-        本人拥有 6 年 Java 开发经验，参与过 ERP、环保、物联网等多个领域项目的全栈开发，熟悉从需求分析到系统上线的完整研发流程。热衷于技术钻研，持续关注行业新技术动态，具备较强的自驱学习能力。积极拥抱 AI 浪潮，善于利用 ChatGPT、Qoder 等 AI 工具加速开发与学习，践行 AI 赋能研发的理念。在团队协作中注重沟通效率与交付质量，有独立负责模块设计与带队推进项目的经验。面对复杂问题能够冷静分析、独立定位并解决，具备较强的抗压能力与责任心。适应能力强，接受出差，愿与团队共同成长。
+        本人拥有 7 年 Java 开发经验，参与过 ERP、环保、物联网、保险、自营商城等多个领域项目的后端/全栈开发，熟悉从需求分析到系统上线的完整研发流程。热衷于技术钻研，持续关注行业新技术动态，具备较强的自驱学习能力，能够快速掌握并落地新技术。在团队协作中注重沟通效率与交付质量，有独立负责模块设计与带队推进项目的经验。面对复杂问题能够冷静分析、独立定位并解决，具备较强的抗压能力与责任心。适应能力强，接受出差，愿与团队共同成长。
       </div>
     </div>
 
